@@ -2,7 +2,7 @@
 
 ######
 
-- JDK 19
+- JDK 1396
 - Maven 3.9
 - MySQL 8
 
